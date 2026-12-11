@@ -555,6 +555,10 @@ h3 {
   padding: 0 0 5.5rem;
 }
 
+.awards-banner {
+  padding-top: 5.5rem;
+}
+
 .special-issue-banner-inner {
   max-width: var(--container);
 }
