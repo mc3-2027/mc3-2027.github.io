@@ -555,8 +555,8 @@ h3 {
   padding: 0 0 5.5rem;
 }
 
-.awards-banner {
-  padding-top: 5.5rem;
+.program-awards {
+  grid-column: 1 / -1;
 }
 
 .special-issue-banner-inner {
